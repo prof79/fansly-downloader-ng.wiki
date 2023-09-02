@@ -1,5 +1,7 @@
 # Settings
 
+**Out-of-date**
+
 **Notes**:
 
 * **Raw code is compatible with python 3.11+ on Windows, Linux & macOS**
@@ -52,10 +54,6 @@ Settings within this category are _not mandatory to modify_ and can be left on d
 10. `separate_previews`: Determines whether the downloads from previews should be categorized into subfolders. Set it to either `True` **or** `False`.
 11. `separate_timeline`: Determines whether the downloads from timeline should be categorized into subfolders. Set it to either `True` **or** `False`.
 
-12. `utilize_duplicate_threshold`: Prevents unnecessary computation or requests to fansly. Set it to either `True` (Recommended) **or** `False`. Enabling this feature reduces the workload for fansly downloader when updating previous download folders, leading to faster completion times. However, it does come with the trade-off of not attempting to search for the last 50% of remaining content if a significant amount of duplicate media has already been identified during the first half of the scraping process.
+12. `use_duplicate_threshold`: Prevents unnecessary computation or requests to Fansly. Set it to either `True` (Recommended) **or** `False`. Enabling this feature reduces the workload for `Fansly Downloader NG` when updating previous download folders, leading to faster completion times. However, it does come with the trade-off of not attempting to search for the last 50% of remaining content if a significant amount of duplicate media has already been identified during the first half of the scraping process.
 
 13. `metadata_handling`: Setting this to `Advanced`, will embed the media ID and filehash as Exif metadata within supported fileformats. `Simple` will incorporate them into the file's name.
-
-#### **The following setting is under the `Other` category**:
-
-14. `version`: Indicates the version of the program. It is automatically changed by the system, so you should not edit it manually.
