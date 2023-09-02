@@ -1,6 +1,6 @@
 # Settings
 
-**Out-of-date**
+***Out-of-date***
 
 **Notes**:
 
