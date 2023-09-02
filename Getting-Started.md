@@ -6,7 +6,7 @@ If you landed here, you'll unfortunately have to spend a handful of minutes on c
 ➡️ **Make sure you have registered an account on Fansly and are currently logged into it with your webbrowser**❗
 
 ### Option 1: Console Tab [Effortless & Recommended]
-1. Open the [Fansly website](https://fansly.com/home) and your browsers [developer console](https://developer.chrome.com/docs/devtools/open/) (Most often Key: F12)
+1. Go to whatever [Fansly](https://fansly.com) creator's account page and open your browser's [developer console](https://developer.chrome.com/docs/devtools/open/) (usually: `<F12>` key)
 2. If your browsers DevTools have not opened on the **Console Tab**, navigate to it
 3. Paste the following code in there & press Enter:
    ```javascript
@@ -22,7 +22,7 @@ If you landed here, you'll unfortunately have to spend a handful of minutes on c
 
 
 ### Option 2: Network Tab [A little more advanced]
-1. Go to whatever Fansly creator's account page and open your browser's [developer console](https://developer.chrome.com/docs/devtools/open/) (usually: `<F12>` key)
+1. Go to whatever [Fansly](https://fansly.com) creator's account page and open your browser's [developer console](https://developer.chrome.com/docs/devtools/open/) (usually: `<F12>` key)
 2. Click on the "Network" tab in your developer console and reload the website by using the rotating arrow symbol to the left of your browsers address bar(Key: F5), while having the developer console open. Now do the steps on the following picture:
 3. [![Developer Tools Instruction](https://i.imgur.com/jzmZZyB.png)](https://camo.githubusercontent.com/116936537c4c1addf8410d9b0a67bedb27e814afc42f336be1ea085d422ab737/68747470733a2f2f692e696d6775722e636f6d2f6a7a6d5a5a79422e706e67)
 4. Now paste both of the strings - that were on the right side of ``authorization:`` & ``User-Agent:`` - which you just copied, as shown in the picture above. Into the configuration file (config.ini) and replace the two strings with their corresponding values. (1. ``[MyAccount]`` > ``Authorization_Token=`` paste the value for ``authorization:``; 2. ``[MyAccount]`` > ``User_Agent=`` paste the value for ``User-Agent:``.
