@@ -1,9 +1,9 @@
 
-# Welcome to the fansly scraper wiki!
+# Welcome to the `Fansly Downloader NG` wiki!
 
-Here you will find more information about Fansly Scraper
+Here you will find more information about `Fansly Downloader NG`.
 
 # Index
-1. [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started)
+1. [Getting Started](https://github.com/Avnsx/fansly/wiki/Get-Started)
 
-2. [Explanation of provided programs & their functionality](https://github.com/Avnsx/fansly/wiki/Explanation-of-provided-programs-&-their-functionality)
+2. [Program settings/options and their functionality](https://github.com/Avnsx/fansly/wiki/Explanation-of-provided-programs-&-their-functionality)
