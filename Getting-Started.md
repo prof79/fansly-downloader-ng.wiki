@@ -1,6 +1,6 @@
 Hey if you landed here, you'll unfortunately have to spend a handful of minutes on configuring Fansly Scraper manually. This process is only required to be done once, at the very first before the first boot up of fansly downloader! So don't worry!
 
-[Click me if you want to know why this is required!](https://github.com/Avnsx/fansly-downloader/wiki/Explanation-of-provided-programs-&-their-functionality#fansly-downloader)
+[Click me if you want to know why this is required!](https://github.com/prof79/fansly-downloader-ng/wiki/Fansly-Downloader-NG-Settings)
 
 # Manual Set Up
 ➡️ **Make sure you have registered an account on fansly and are currently logged into it with your webbrowser**❗
