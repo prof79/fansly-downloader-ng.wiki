@@ -1,7 +1,7 @@
 ## Fansly Downloader
-`Raw code is compatible with python 3.7+ on Windows, Linux & macOS`
+**Raw code is compatible with python 3.11+ on Windows, Linux & macOS**
 
-`Executable is compatible with Windows only`
+**Executable is compatible with Windows only**
 
 When the program is booted up, it will try to read a configuration file called config.ini, which needs to have specific information that allows the downloader to run directly through your fansly account and have access to the content that your account has access to (stuff that you bought / that is only available to your account for whatever reason). This is why it is important for you to make sure your configuration file is properly set up. You can read more about it on [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started). Essentially it logs into your account, pretending you are browsing fansly, but actually it's downloading each media content one after another, while on Fanslys network traffic it looks like you are basically opening different sections of the website and are scrolling down forever, which would result in loading every image / video available.
 
